@@ -1,0 +1,24 @@
+{
+  "name": "openapi-mcp-contract-check-kit",
+  "version": "0.1.0",
+  "description": "Offline-first OpenAPI-to-MCP contract checks for agent tool readiness.",
+  "type": "module",
+  "bin": {
+    "openapi-mcp-contract-check": "./scripts/check.js"
+  },
+  "scripts": {
+    "check": "node scripts/check.js fixtures/sample-openapi.json"
+  },
+  "keywords": [
+    "openapi",
+    "mcp",
+    "agent-tools",
+    "contract-testing",
+    "schema"
+  ],
+  "author": "vivian254338489",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

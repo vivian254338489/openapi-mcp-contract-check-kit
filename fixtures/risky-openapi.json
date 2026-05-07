@@ -1,0 +1,67 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Risky Example API",
+    "version": "0.0.1"
+  },
+  "paths": {
+    "/deep/action": {
+      "post": {
+        "summary": "Deep action",
+        "description": "",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "a": {
+                    "type": "object",
+                    "properties": {
+                      "b": {
+                        "type": "object",
+                        "properties": {
+                          "c": {
+                            "type": "object",
+                            "properties": {
+                              "d": {
+                                "type": "object",
+                                "properties": {
+                                  "e": {
+                                    "type": "object",
+                                    "properties": {
+                                      "f": {
+                                        "type": "object",
+                                        "properties": {
+                                          "g": {
+                                            "type": "object",
+                                            "properties": {
+                                              "h": { "type": "string" }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  }
+}
